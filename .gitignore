@@ -1,0 +1,76 @@
+# --- Secrets (هرگز commit نشود) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+
+# --- PHP / Composer ---
+/vendor/
+composer.phar
+.phpunit.result.cache
+.phpunit.cache/
+
+# --- Node (asset build) ---
+/node_modules/
+/public/build/
+/public/hot
+npm-debug.log*
+
+# --- Runtime & storage ---
+/storage/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+*.log
+
+# --- Database dumps / data ---
+*.sql
+*.sqlite
+*.sqlite3
+/database/*.sqlite
+
+# --- Project-local secrets & runtime (crm_derakht_sepid) ---
+crm_derakht_sepid/config.local.php
+crm_derakht_sepid/push/vapid.json
+crm_derakht_sepid/push/send.log
+crm_derakht_sepid/push/state.json
+crm_derakht_sepid/push/push.log
+crm_derakht_sepid/backups/*
+!crm_derakht_sepid/backups/.htaccess
+crm_derakht_sepid/uploads/**/*.jpg
+crm_derakht_sepid/uploads/**/*.jpeg
+crm_derakht_sepid/uploads/**/*.png
+crm_derakht_sepid/uploads/**/*.gif
+crm_derakht_sepid/uploads/**/*.webp
+crm_derakht_sepid/uploads/**/*.pdf
+crm_derakht_sepid/uploads/**/*.xlsx
+crm_derakht_sepid/uploads/**/*.doc
+crm_derakht_sepid/uploads/**/*.docx
+crm_derakht_sepid/uploads/**/*.zip
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# پکیج آمادهٔ آپلود هاست (ساختهٔ دستی)
+/derakht-sepid-crm-host.zip
+/derakht-sepid-crm-host-*.zip
+
+!website/DATABASE-SCHEMA.sql
+!website/SHOP-SCHEMA.sql
+website/config.php
+website/config.local.php
+website/uploads/*
+!website/uploads/.gitkeep
+!website/uploads/.htaccess
+website/logs/*
+
+/deploy-packages/
+
+site-crm.local.php
